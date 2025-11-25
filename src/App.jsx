@@ -19,10 +19,10 @@ import {
 
 // Configuration variables provided by the environment
 
-const apiKey = "AIzaSyDQc2btyEInRlAG6sHCWxxaVSNyfQTMqVc";
+const apiKey = import.meta.env.VITE_GOOGLE_API_KEY;
 
 // The API URL is simplified to rely on the environment's automatic header injection for authorization.
-const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
+const MODEL_NAME = import.meta.env.VITE_MODEL_NAME;
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${apiKey}`;
 // JSON Schema for structured output
 const ideaSchema = {
